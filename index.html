@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Label App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="age-label-card">
+        <h1>Age Label</h1>
+        <p class="subtitle">Enter your birthday to generate your age</p>
+        
+        <div class="input-group">
+            <label for="birthDate">Date of Birth</label>
+            <input type="date" id="birthDate">
+            <small id="error-empty">Please select a date!</small>
+            <small id="error-future">Date cannot be in the future!</small>
+        </div>
+
+        <button onclick="calculateAgeLabel()">Calculate Age</button>
+
+        <div class="results">
+            <div class="result-box">
+                <span id="years">-</span>
+                <p>Years</p>
+            </div>
+            <div class="result-box">
+                <span id="months">-</span>
+                <p>Months</p>
+            </div>
+            <div class="result-box">
+                <span id="days">-</span>
+                <p>Days</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
